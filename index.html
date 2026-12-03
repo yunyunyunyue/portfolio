@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>71® — 个人作品集 Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<header class="site-header">
+  <a class="logo" href="#top">71<sup>®</sup></a>
+  <nav class="site-nav">
+    <a href="#works">作品 Index</a>
+    <a href="#about">关于 About</a>
+    <a href="#contact">联系 Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-kicker reveal">视觉设计师 — Visual Designer</p>
+    <h1 class="hero-title">
+      <span class="line-solid">设计作品集</span>
+      <span class="line-outline">SELECTED WORKS</span>
+    </h1>
+    <div class="hero-foot">
+      <span>© 2023 — 2026</span>
+      <span class="scroll-hint">Scroll 下滑 ↓</span>
+      <span>个人作品集</span>
+    </div>
+  </section>
+
+  <!-- SPIRAL 螺旋区（WebGL） -->
+  <section class="helix-track" id="helixTrack">
+    <div class="helix-stage">
+      <div class="helix-word">WORKS</div>
+      <canvas class="spiral-canvas" id="spiralCanvas"></canvas>
+      <p class="helix-caption">Selected Works — 滚动旋转 · 点击查看详情</p>
+      <div class="hover-pill hidden" id="hoverPill">
+        <div class="hover-pill-inner">
+          <img id="hoverPillThumb" src="" alt="">
+          <h4 id="hoverPillTitle"></h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS LIST 列表区（pacome 居中大字版式） -->
+  <section class="works" id="works">
+    <ul class="works-list" id="worksList">
+      <li data-img="assets/works/bailu.jpg"><p class="w-title">鹿王本生 AIGC动画</p></li>
+      <li data-img="assets/works/forest.jpg"><p class="w-title">心景漫游：情绪疗愈之旅</p></li>
+      <li data-img="assets/works/horse.jpg"><p class="w-title">丙马·潮启新岁</p></li>
+      <li data-img="assets/works/museum.jpg"><p class="w-title">博物馆敲击 ASMR视频</p></li>
+      <li data-img="assets/works/farm-app.jpg"><p class="w-title">禾畔云助农UI</p></li>
+      <li data-img="assets/works/sharks.jpg"><p class="w-title">Imagine Dragons周边</p></li>
+    </ul>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <p class="about-text reveal">数字媒体艺术专业在读。<br>做界面、剪片子——什么都学一点，<br>正在找到那个“想一直做下去”的方向。<br>这里收录了 2023—2026 年间的六个代表项目。<br>目前正在寻找实习与全职机会，欢迎来聊聊。</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <a class="f-mail" href="mailto:543180034@qq.com">543180034@qq.com</a>
+    <div class="f-row">
+      <span>© 2026 71®</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+</main>
+
+<!-- 鼠标跟随预览图（图片堆栈） -->
+<div class="hover-preview" id="hoverPreview"></div>
+
+<!-- 详情页（滑动进入） -->
+<div class="detail" id="detail" aria-hidden="true">
+  <div class="detail-scroll">
+    <div class="detail-content" id="detailContent">
+      <div class="detail-top">
+        <button class="detail-close" id="detailClose">← 返回列表 Back</button>
+        <span class="detail-num" id="dNum">01</span>
+      </div>
+      <h2 class="detail-title" id="dTitle">项目一</h2>      <div class="detail-meta">
+        <div><span>类型 Type</span><b id="dCat">品牌视觉</b></div>
+        <div><span>年份 Year</span><b id="dYear">2026</b></div>
+      </div>
+      <div class="detail-media" id="dMedia"></div>
+      <div class="detail-body">
+        <p id="dDesc">这里是项目描述占位文字。</p>
+        <p>点击左上角「返回列表」或按 ESC 键即可滑回索引页；底部「下一个项目」可以不返回列表直接连续浏览全部案例。</p>
+      </div>
+      <div class="detail-grid" id="dGrid"></div>
+      <button class="detail-next" id="detailNext">下一个项目 <span>→</span></button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

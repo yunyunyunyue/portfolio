@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2b2b"/>
+      <stop offset="1" stop-color="#0e0e0e"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0.5" cy="0.38" r="0.75">
+      <stop offset="0" stop-color="#565656" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <circle cx="300" cy="310" r="180" fill="none" stroke="#ffffff" stroke-opacity="0.22"/>
+  <circle cx="300" cy="310" r="120" fill="url(#r)"/>
+  <line x1="60" y1="690" x2="540" y2="690" stroke="#ffffff" stroke-opacity="0.3"/>
+  <text x="60" y="735" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#ffffff" fill-opacity="0.85" letter-spacing="6">IMAGE — 01</text>
+  <text x="60" y="95" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#ffffff" fill-opacity="0.5" letter-spacing="8">71®</text>
+</svg>
